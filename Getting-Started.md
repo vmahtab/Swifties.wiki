@@ -7,4 +7,4 @@ Description of running the project
 [Apple Maps](https://developer.apple.com/maps/)
 
 ### Backend Dependencies
-[ChatGPT and Whisper APIs](https://openai.com/blog/introducing-chatgpt-and-whisper-apis)* * 
+[ChatGPT and Whisper APIs](https://openai.com/blog/introducing-chatgpt-and-whisper-apis)
