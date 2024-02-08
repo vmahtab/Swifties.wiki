@@ -3,10 +3,10 @@ Description of running the project.
 
 Documentation on **how to build and run your project**. For now, simply list and provide a link to all 3rd-party tools, libraries, SDKs, APIs your project will rely on **directly**, that is, you don't need to list libraries that will be installed automatically as dependencies when installing the libraries you rely on directly. List **both** front-end and back-end dependencies.
 
-## Third-party Tools Used in This Project
+# Third-party Tools Used in This Project
 
-### Frontend Dependencies
+## Frontend Dependencies
 [Apple Maps](https://developer.apple.com/maps/)
 
-### Backend Dependencies
+## Backend Dependencies
 [ChatGPT and Whisper APIs](https://openai.com/blog/introducing-chatgpt-and-whisper-apis)
