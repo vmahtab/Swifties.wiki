@@ -5,4 +5,4 @@ Take a look at our table of contents
 # **[Model and Engine](https://github.com/oreoqke/Swifties/wiki/Model-and-Engine)**
 # **[APIs and Controller](https://github.com/oreoqke/Swifties/wiki/APIs-and-Controller)**
 # **[View UI/UX](https://github.com/oreoqke/Swifties/wiki/View-UI-UX)**
-# **Team Roster**
+# **[Team Roster](https://github.com/oreoqke/Swifties/wiki/Team-Roster)**
