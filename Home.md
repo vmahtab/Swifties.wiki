@@ -1,6 +1,7 @@
 # Welcome to the Swifties wiki!
 Take a look at our table of contents
 
+# Table of Contents:
 ## **[Getting Started](https://github.com/oreoqke/Swifties/wiki/2.-Getting-Started)**
 Learn how to get our code up and running.
 ## **[Model and Engine](https://github.com/oreoqke/Swifties/wiki/3.-Model-and-Engine)**
